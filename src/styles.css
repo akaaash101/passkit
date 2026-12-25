@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #111113;
+  --color-card: #1b1b1e;
+  --color-ink: #ededef;
+  --color-muted: #a6a6ae;
+  --color-line: #303036;
+  --color-field: #6e6e77;
+  --color-bad: #ff8f8f;
+  --color-warn: #f2c265;
+  --color-good: #7fd6a4;
+}
+
+:root { color-scheme: dark; }
+body { background: var(--color-page); color: var(--color-ink); font-family: system-ui, sans-serif; }
+:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+
+@utility btn { border: 1px solid var(--color-field); border-radius: 0.5rem; padding: 0.45rem 0.9rem; font-size: 0.875rem; cursor: pointer; }
+@utility btn-primary { background: var(--color-ink); color: var(--color-page); border-color: var(--color-ink); }
+@utility card { background: var(--color-card); border: 1px solid var(--color-line); border-radius: 0.75rem; padding: 1.25rem; }
+@utility input { width: 100%; background: var(--color-page); border: 1px solid var(--color-field); border-radius: 0.5rem; padding: 0.5rem 0.75rem; font-size: 0.875rem; }
